@@ -1,16 +1,16 @@
-## Hi there 👋
+# Stefano Sarioli
 
-<!--
-**stefano-sarioli/stefano-sarioli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior software engineer working on data and ML platforms at Prima Assicurazioni. I build reliable pipelines, model lifecycle tooling and shared infrastructure, with a focus on correctness, safe releases and maintainability.
 
-Here are some ideas to get you started:
+My background includes backend and product engineering, plus more than five years in engineering management. I bring that experience to architecture, mentoring and cross-team technical work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of focus
+
+- Data and ML systems: Python, SQL, Spark, Databricks, Delta Lake and MLflow
+- Platform engineering: AWS, Pulumi, GitHub Actions and CI/CD
+- Reliability: ingestion correctness, versioned data products, regression testing and recoverable deployments
+- Earlier work: Ruby on Rails and distributed product engineering
+
+Most of my professional work is in company repositories. The public repositories here are personal projects and contributions.
+
+[LinkedIn](https://www.linkedin.com/in/stefano-sarioli/)
